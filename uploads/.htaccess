@@ -1,0 +1,5 @@
+# Cegah file skrip dieksekusi dari folder upload
+<FilesMatch "\.(php|phtml|php\d|phar|pl|py|cgi|sh)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes

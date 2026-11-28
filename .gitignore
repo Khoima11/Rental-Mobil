@@ -1,0 +1,9 @@
+# Bukti pembayaran pelanggan (data pribadi) tidak ikut di-commit
+uploads/bukti/*
+!uploads/bukti/.htaccess
+
+# File sistem/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
